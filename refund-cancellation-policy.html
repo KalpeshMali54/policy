@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refund and Cancellation Policy</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Refund and Cancellation Policy detailing order cancellations, return windows, and refund processes.">
+    <meta name="robots" content="index, follow">
+    <style>
+        /* Modern CSS Reset & Variable Definitions */
+        :root {
+            --primary: #0f172a; /* Slate 900 */
+            --accent: #2563eb; /* Blue 600 */
+            --accent-hover: #1d4ed8;
+            --text-primary: #1e293b; /* Slate 800 */
+            --text-secondary: #475569; /* Slate 600 */
+            --text-light: #94a3b8; /* Slate 400 */
+            --bg-body: #f8fafc; /* Slate 50 */
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0; /* Slate 200 */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.04), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+            --font-stack: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Auto Dark Mode Theme */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #f8fafc;
+                --accent: #3b82f6;
+                --accent-hover: #60a5fa;
+                --text-primary: #f1f5f9; /* Slate 100 */
+                --text-secondary: #cbd5e1; /* Slate 300 */
+                --text-light: #64748b;
+                --bg-body: #0f172a; /* Slate 900 */
+                --bg-card: #1e293b; /* Slate 800 */
+                --border-color: #334155; /* Slate 700 */
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Page Layout Container */
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 2.5rem 1.25rem;
+            flex-grow: 1;
+        }
+
+        /* Header Style */
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .brand-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            margin-bottom: 1.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .brand-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: var(--accent);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.025em;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Content Card Container */
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 3rem;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        /* Styling for Policy Content - styles injected HTML dynamically */
+        .policy-content {
+            font-size: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Heading margins & hierarchy */
+        .policy-content h1, 
+        .policy-content h2, 
+        .policy-content h3, 
+        .policy-content h4 {
+            color: var(--primary);
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .policy-content h1:first-child,
+        .policy-content h2:first-child,
+        .policy-content h3:first-child {
+            margin-top: 0;
+        }
+
+        .policy-content h1 { font-size: 1.75rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .policy-content h2 { font-size: 1.4rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .policy-content h3 { font-size: 1.2rem; }
+        .policy-content h4 { font-size: 1.05rem; }
+
+        /* Paragraphs and Text Blocks */
+        .policy-content p {
+            margin-bottom: 1.25rem;
+            color: var(--text-secondary);
+        }
+
+        /* Links */
+        .policy-content a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--accent);
+            transition: var(--transition);
+        }
+
+        .policy-content a:hover {
+            color: var(--accent-hover);
+            border-bottom-style: solid;
+        }
+
+        /* Lists */
+        .policy-content ul, 
+        .policy-content ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        .policy-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tables (Responsive Layout support) */
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .policy-content table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        .policy-content th, 
+        .policy-content td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .policy-content th {
+            background-color: var(--bg-body);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .policy-content tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Blockquotes */
+        .policy-content blockquote {
+            border-left: 4px solid var(--accent);
+            padding: 0.75rem 1.25rem;
+            margin: 1.5rem 0;
+            background-color: var(--bg-body);
+            color: var(--text-secondary);
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        /* Footer styling */
+        footer {
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+            padding: 2rem 1.25rem;
+            margin-top: auto;
+            width: 100%;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Mobile Styling / WebView Optimized */
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+
+            .header {
+                margin-bottom: 1.5rem;
+            }
+
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .card {
+                padding: 1.5rem;
+                border-radius: 8px;
+                box-shadow: var(--shadow-sm);
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.25rem;
+            }
+
+            .footer-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+        }
+
+        /* Printing optimizations */
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+            }
+
+            .container {
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .card {
+                border: none;
+                box-shadow: none;
+                padding: 0;
+            }
+
+            .brand-icon, footer {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="brand-icon">
+                <!-- Return Arrow Icon for Refunds & Cancellations -->
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                    <polyline points="3 3 3 8 8 8"></polyline>
+                </svg>
+            </div>
+            <h1>Refund &amp; Cancellation Policy</h1>
+            <p>Please review our policy regarding returns, refunds, and cancellation processes.</p>
+        </header>
+
+        <!-- Card Wrapper -->
+        <main class="card">
+            <!-- Injected Content Placeholder -->
+            <article class="policy-content">
+                <p><strong>Last Updated: June 24, 2026</strong></p>
+                <p>This Refund &amp; Cancellation Policy applies to the Kventro mobile application and related services operated by Kalpesh ("Service Provider").</p>
+                <p>By placing a booking through the Application, you agree to this Refund &amp; Cancellation Policy.</p>
+
+                <h2>Booking Cancellation by User</h2>
+                <p>Users may request cancellation of a booking through the Application or by contacting the Service Provider.</p>
+                <p>Refund eligibility depends on the cancellation timing and the status of the booking.</p>
+
+                <h3>Before Vendor Confirmation</h3>
+                <p>If a booking is cancelled before it has been confirmed by the vendor or service provider, the user will generally be eligible for a full refund of the amount paid.</p>
+
+                <h3>After Vendor Confirmation</h3>
+                <p>Once a booking has been confirmed by the vendor or service provider, cancellation charges may apply.</p>
+                <p>The refund amount, if any, will depend on:</p>
+                <ul>
+                    <li>Time remaining before the scheduled event</li>
+                    <li>Vendor cancellation policies</li>
+                    <li>Services already reserved or purchased</li>
+                    <li>Costs already incurred by the vendor</li>
+                </ul>
+
+                <h2>Non-Refundable Situations</h2>
+                <p>Refunds may not be provided in the following situations:</p>
+                <ul>
+                    <li>The event date has passed</li>
+                    <li>Services have already been delivered</li>
+                    <li>Incorrect information was provided by the user</li>
+                    <li>The user fails to attend or utilize the booked service</li>
+                    <li>Violation of Application Terms &amp; Conditions</li>
+                    <li>Fraudulent transactions or abuse of promotional offers</li>
+                </ul>
+
+                <h2>Cancellation by Vendor</h2>
+                <p>If a vendor cancels a confirmed booking and no suitable replacement can be arranged, the user may be eligible for a full or partial refund depending on the circumstances.</p>
+                <p>The Service Provider will make reasonable efforts to assist users in finding alternative service providers where possible.</p>
+
+                <h2>Cancellation by Kventro</h2>
+                <p>The Service Provider reserves the right to cancel bookings in cases including but not limited to:</p>
+                <ul>
+                    <li>Suspected fraud</li>
+                    <li>Payment verification failure</li>
+                    <li>Technical errors</li>
+                    <li>Pricing mistakes</li>
+                    <li>Violation of Terms &amp; Conditions</li>
+                    <li>Safety or legal concerns</li>
+                </ul>
+                <p>Where appropriate, eligible payments will be refunded.</p>
+
+                <h2>Refund Processing</h2>
+                <p>Approved refunds will be processed to the original payment method used during booking.</p>
+                <p>Refund timelines may vary depending on the payment provider, bank, card issuer, or UPI provider.</p>
+                <p>Typical processing times:</p>
+                <ul>
+                    <li>UPI Payments: 3–7 business days</li>
+                    <li>Debit/Credit Cards: 5–10 business days</li>
+                    <li>Net Banking: 5–10 business days</li>
+                </ul>
+                <p>Actual timelines may vary based on the payment provider.</p>
+
+                <h2>Razorpay Payments</h2>
+                <p>Payments processed through Razorpay are subject to Razorpay's payment processing systems and timelines.</p>
+                <p>While the Service Provider will initiate approved refunds promptly, the final credit timeline depends on Razorpay and the user's bank or payment provider.</p>
+
+                <h2>Disputes and Chargebacks</h2>
+                <p>Users are encouraged to contact the Service Provider before initiating a chargeback or payment dispute.</p>
+                <p>Fraudulent chargebacks, payment abuse, or misuse of the refund system may result in suspension or termination of the user's account.</p>
+
+                <h2>Force Majeure</h2>
+                <p>Refunds may be affected by circumstances beyond the reasonable control of the Service Provider or vendors, including:</p>
+                <ul>
+                    <li>Natural disasters</li>
+                    <li>Government restrictions</li>
+                    <li>Public emergencies</li>
+                    <li>Internet or infrastructure failures</li>
+                    <li>Other force majeure events</li>
+                </ul>
+                <p>Each situation will be evaluated individually.</p>
+
+                <h2>Changes to This Policy</h2>
+                <p>The Service Provider may update this Refund &amp; Cancellation Policy from time to time.</p>
+                <p>Updated versions will be published through the Application or official website.</p>
+                <p>Continued use of the Application after updates constitutes acceptance of the revised policy.</p>
+
+                <h2>Contact Us</h2>
+                <p>For refund or cancellation requests, please contact:</p>
+                <p><strong>Service Provider:</strong> Kalpesh<br>
+                <strong>Application:</strong> Kventro<br>
+                <strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+                <p>Requests should include:</p>
+                <ul>
+                    <li>Booking ID</li>
+                    <li>Registered email address</li>
+                    <li>Contact number</li>
+                    <li>Reason for cancellation or refund request</li>
+                </ul>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                &copy; <span id="current-year">2026</span> All rights reserved.
+            </div>
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update year dynamically
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

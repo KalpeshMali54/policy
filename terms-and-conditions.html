@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Terms and Conditions governing the use of our services, website, and products.">
+    <meta name="robots" content="index, follow">
+    <style>
+        /* Modern CSS Reset & Variable Definitions */
+        :root {
+            --primary: #0f172a; /* Slate 900 */
+            --accent: #2563eb; /* Blue 600 */
+            --accent-hover: #1d4ed8;
+            --text-primary: #1e293b; /* Slate 800 */
+            --text-secondary: #475569; /* Slate 600 */
+            --text-light: #94a3b8; /* Slate 400 */
+            --bg-body: #f8fafc; /* Slate 50 */
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0; /* Slate 200 */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.04), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+            --font-stack: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Auto Dark Mode Theme */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #f8fafc;
+                --accent: #3b82f6;
+                --accent-hover: #60a5fa;
+                --text-primary: #f1f5f9; /* Slate 100 */
+                --text-secondary: #cbd5e1; /* Slate 300 */
+                --text-light: #64748b;
+                --bg-body: #0f172a; /* Slate 900 */
+                --bg-card: #1e293b; /* Slate 800 */
+                --border-color: #334155; /* Slate 700 */
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Page Layout Container */
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 2.5rem 1.25rem;
+            flex-grow: 1;
+        }
+
+        /* Header Style */
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .brand-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            margin-bottom: 1.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .brand-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: var(--accent);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.025em;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Content Card Container */
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 3rem;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        /* Styling for Policy Content - styles injected HTML dynamically */
+        .policy-content {
+            font-size: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Heading margins & hierarchy */
+        .policy-content h1, 
+        .policy-content h2, 
+        .policy-content h3, 
+        .policy-content h4 {
+            color: var(--primary);
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .policy-content h1:first-child,
+        .policy-content h2:first-child,
+        .policy-content h3:first-child {
+            margin-top: 0;
+        }
+
+        .policy-content h1 { font-size: 1.75rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .policy-content h2 { font-size: 1.4rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .policy-content h3 { font-size: 1.2rem; }
+        .policy-content h4 { font-size: 1.05rem; }
+
+        /* Paragraphs and Text Blocks */
+        .policy-content p {
+            margin-bottom: 1.25rem;
+            color: var(--text-secondary);
+        }
+
+        /* Links */
+        .policy-content a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--accent);
+            transition: var(--transition);
+        }
+
+        .policy-content a:hover {
+            color: var(--accent-hover);
+            border-bottom-style: solid;
+        }
+
+        /* Lists */
+        .policy-content ul, 
+        .policy-content ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        .policy-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tables (Responsive Layout support) */
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .policy-content table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        .policy-content th, 
+        .policy-content td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .policy-content th {
+            background-color: var(--bg-body);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .policy-content tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Blockquotes */
+        .policy-content blockquote {
+            border-left: 4px solid var(--accent);
+            padding: 0.75rem 1.25rem;
+            margin: 1.5rem 0;
+            background-color: var(--bg-body);
+            color: var(--text-secondary);
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        /* Footer styling */
+        footer {
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+            padding: 2rem 1.25rem;
+            margin-top: auto;
+            width: 100%;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Mobile Styling / WebView Optimized */
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+
+            .header {
+                margin-bottom: 1.5rem;
+            }
+
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .card {
+                padding: 1.5rem;
+                border-radius: 8px;
+                box-shadow: var(--shadow-sm);
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.25rem;
+            }
+
+            .footer-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+        }
+
+        /* Printing optimizations */
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+            }
+
+            .container {
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .card {
+                border: none;
+                box-shadow: none;
+                padding: 0;
+            }
+
+            .brand-icon, footer {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="brand-icon">
+                <!-- Document/Contract Icon for Terms & Conditions -->
+                <svg viewBox="0 0 24 24">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+            </div>
+            <h1>Terms &amp; Conditions</h1>
+            <p>Please read these terms and conditions carefully before using our services.</p>
+        </header>
+
+        <!-- Card Wrapper -->
+        <main class="card">
+            <!-- Injected Content Placeholder -->
+            <article class="policy-content">
+                <p><strong>Last Updated: June 24, 2026</strong></p>
+                <p>These Terms &amp; Conditions ("Terms") govern your access to and use of the Kventro mobile application and related services ("Application") operated by Kalpesh ("Service Provider").</p>
+                <p>By downloading, accessing, or using the Application, you agree to be bound by these Terms. If you do not agree, please do not use the Application.</p>
+
+                <h2>Eligibility</h2>
+                <p>You must be at least 18 years of age to use the Application.</p>
+                <p>By using the Application, you represent and warrant that you have the legal capacity to enter into a binding agreement under applicable law.</p>
+
+                <h2>Description of Services</h2>
+                <p>Kventro is a platform that helps users discover, connect with, and book event-related services, including but not limited to chefs, event providers, decorations, cakes, and related services.</p>
+                <p>The Service Provider acts solely as a technology platform facilitating connections between users and independent service providers.</p>
+
+                <h2>Marketplace Disclaimer</h2>
+                <p>The Service Provider does not directly provide chef services, catering services, decoration services, venue services, or other third-party services listed through the Application.</p>
+                <p>The Service Provider is not responsible for:</p>
+                <ul>
+                    <li>Quality of services provided by vendors</li>
+                    <li>Vendor conduct or behavior</li>
+                    <li>Delays, cancellations, or non-performance by vendors</li>
+                    <li>Disputes between users and vendors</li>
+                    <li>Accuracy of information provided by vendors</li>
+                </ul>
+                <p>Users engage service providers at their own discretion and risk.</p>
+
+                <h2>Account Registration</h2>
+                <p>To access certain features, users may be required to create an account.</p>
+                <p>You agree to:</p>
+                <ul>
+                    <li>Provide accurate information</li>
+                    <li>Keep login credentials secure</li>
+                    <li>Maintain updated account information</li>
+                    <li>Accept responsibility for activities conducted through your account</li>
+                </ul>
+                <p>You are responsible for maintaining the confidentiality of your account credentials.</p>
+
+                <h2>Booking Services</h2>
+                <p>Users may submit booking requests through the Application.</p>
+                <p>A booking may remain pending until:</p>
+                <ul>
+                    <li>Vendor confirmation</li>
+                    <li>Availability verification</li>
+                    <li>Successful payment verification</li>
+                </ul>
+                <p>The Service Provider reserves the right to cancel or reject bookings where fraud, technical errors, pricing mistakes, or policy violations are identified.</p>
+
+                <h2>Payments</h2>
+                <p>Payments may be processed through third-party payment providers including Razorpay.</p>
+                <p>The Service Provider does not store complete credit card details, debit card details, UPI PINs, banking passwords, or similar sensitive financial information.</p>
+                <p>Payment processing is subject to the terms and policies of the respective payment provider.</p>
+
+                <h2>Refunds and Cancellations</h2>
+                <p>Refunds and cancellations are governed by the separate Refund &amp; Cancellation Policy published by the Service Provider.</p>
+                <p>By using the Application and placing bookings, you agree to the applicable Refund &amp; Cancellation Policy.</p>
+
+                <h2>Acceptable Use</h2>
+                <p>You agree not to:</p>
+                <ul>
+                    <li>Violate any applicable laws</li>
+                    <li>Upload harmful or malicious content</li>
+                    <li>Interfere with Application security</li>
+                    <li>Impersonate another person</li>
+                    <li>Submit false booking requests</li>
+                    <li>Engage in fraud or payment abuse</li>
+                    <li>Harass, threaten, or abuse other users or vendors</li>
+                    <li>Attempt unauthorized access to systems or accounts</li>
+                </ul>
+
+                <h2>User Content</h2>
+                <p>Where the Application allows reviews, ratings, messages, photos, or other content, you retain ownership of your content.</p>
+                <p>By submitting content, you grant the Service Provider a non-exclusive, worldwide, royalty-free license to display, reproduce, and use such content in connection with operating and improving the Application.</p>
+                <p>You represent that you have all necessary rights to submit such content.</p>
+
+                <h2>Intellectual Property</h2>
+                <p>All Application content, software, designs, trademarks, logos, graphics, text, branding, and related intellectual property remain the exclusive property of the Service Provider or its licensors.</p>
+                <p>You may not:</p>
+                <ul>
+                    <li>Copy</li>
+                    <li>Modify</li>
+                    <li>Distribute</li>
+                    <li>Reverse engineer</li>
+                    <li>Decompile</li>
+                    <li>Create derivative works</li>
+                </ul>
+                <p>without prior written permission.</p>
+
+                <h2>Account Suspension and Termination</h2>
+                <p>The Service Provider may suspend or terminate accounts that:</p>
+                <ul>
+                    <li>Violate these Terms</li>
+                    <li>Engage in fraudulent activity</li>
+                    <li>Abuse payment systems</li>
+                    <li>Initiate fraudulent chargebacks</li>
+                    <li>Submit fake reviews</li>
+                    <li>Harass other users or vendors</li>
+                    <li>Violate applicable laws</li>
+                </ul>
+                <p>The Service Provider may investigate suspected violations and take appropriate action.</p>
+
+                <h2>Third-Party Services</h2>
+                <p>The Application may integrate third-party services including:</p>
+                <ul>
+                    <li>Firebase</li>
+                    <li>Google Maps Platform</li>
+                    <li>Razorpay</li>
+                    <li>Analytics providers</li>
+                </ul>
+                <p>Use of such services may be subject to their own terms and privacy policies.</p>
+
+                <h2>Availability of Services</h2>
+                <p>The Service Provider strives to maintain uninterrupted access but does not guarantee that the Application will always be available, secure, or error-free.</p>
+                <p>The Service Provider may:</p>
+                <ul>
+                    <li>Modify features</li>
+                    <li>Add or remove services</li>
+                    <li>Perform maintenance</li>
+                    <li>Temporarily suspend access</li>
+                </ul>
+                <p>without prior notice where reasonably necessary.</p>
+
+                <h2>Limitation of Liability</h2>
+                <p>To the fullest extent permitted by law, the Service Provider shall not be liable for:</p>
+                <ul>
+                    <li>Indirect damages</li>
+                    <li>Loss of profits</li>
+                    <li>Loss of business opportunities</li>
+                    <li>Data loss</li>
+                    <li>Service interruptions</li>
+                    <li>Vendor-related disputes</li>
+                </ul>
+                <p>Nothing in these Terms excludes liability that cannot be excluded under applicable law.</p>
+
+                <h2>Indemnification</h2>
+                <p>You agree to indemnify and hold harmless the Service Provider from claims, damages, losses, liabilities, and expenses arising from:</p>
+                <ul>
+                    <li>Your misuse of the Application</li>
+                    <li>Violation of these Terms</li>
+                    <li>Violation of applicable laws</li>
+                    <li>Content submitted by you</li>
+                </ul>
+
+                <h2>Privacy</h2>
+                <p>Your use of the Application is also governed by the Privacy Policy.</p>
+                <p>Please review the Privacy Policy carefully before using the Application.</p>
+
+                <h2>Governing Law</h2>
+                <p>These Terms shall be governed and interpreted in accordance with the laws of India.</p>
+
+                <h2>Jurisdiction</h2>
+                <p>Any disputes arising from or relating to these Terms shall be subject to the exclusive jurisdiction of the courts located in Udaipur, Rajasthan, India.</p>
+
+                <h2>Changes to These Terms</h2>
+                <p>The Service Provider may update these Terms from time to time.</p>
+                <p>Updated versions will be posted within the Application or on the official website. Continued use of the Application after updates constitutes acceptance of the revised Terms.</p>
+
+                <h2>Contact Us</h2>
+                <p>For questions regarding these Terms &amp; Conditions, please contact:</p>
+                <p><strong>Service Provider:</strong> Kalpesh<br>
+                <strong>Application:</strong> Kventro<br>
+                <strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                &copy; <span id="current-year">2026</span> All rights reserved.
+            </div>
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="refund-cancellation-policy.html">Refund & Cancellation</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update year dynamically
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

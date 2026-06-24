@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Privacy Policy detailing how we collect, use, and protect your personal information.">
+    <meta name="robots" content="index, follow">
+    <style>
+        /* Modern CSS Reset & Variable Definitions */
+        :root {
+            --primary: #0f172a; /* Slate 900 */
+            --accent: #2563eb; /* Blue 600 */
+            --accent-hover: #1d4ed8;
+            --text-primary: #1e293b; /* Slate 800 */
+            --text-secondary: #475569; /* Slate 600 */
+            --text-light: #94a3b8; /* Slate 400 */
+            --bg-body: #f8fafc; /* Slate 50 */
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0; /* Slate 200 */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.04), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+            --font-stack: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Auto Dark Mode Theme */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #f8fafc;
+                --accent: #3b82f6;
+                --accent-hover: #60a5fa;
+                --text-primary: #f1f5f9; /* Slate 100 */
+                --text-secondary: #cbd5e1; /* Slate 300 */
+                --text-light: #64748b;
+                --bg-body: #0f172a; /* Slate 900 */
+                --bg-card: #1e293b; /* Slate 800 */
+                --border-color: #334155; /* Slate 700 */
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Page Layout Container */
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 2.5rem 1.25rem;
+            flex-grow: 1;
+        }
+
+        /* Header Style */
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .brand-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            margin-bottom: 1.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .brand-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: var(--accent);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.025em;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Content Card Container */
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 3rem;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        /* Styling for Policy Content - styles injected HTML dynamically */
+        .policy-content {
+            font-size: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Heading margins & hierarchy */
+        .policy-content h1, 
+        .policy-content h2, 
+        .policy-content h3, 
+        .policy-content h4 {
+            color: var(--primary);
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .policy-content h1:first-child,
+        .policy-content h2:first-child,
+        .policy-content h3:first-child {
+            margin-top: 0;
+        }
+
+        .policy-content h1 { font-size: 1.75rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .policy-content h2 { font-size: 1.4rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+        .policy-content h3 { font-size: 1.2rem; }
+        .policy-content h4 { font-size: 1.05rem; }
+
+        /* Paragraphs and Text Blocks */
+        .policy-content p {
+            margin-bottom: 1.25rem;
+            color: var(--text-secondary);
+        }
+
+        /* Links */
+        .policy-content a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--accent);
+            transition: var(--transition);
+        }
+
+        .policy-content a:hover {
+            color: var(--accent-hover);
+            border-bottom-style: solid;
+        }
+
+        /* Lists */
+        .policy-content ul, 
+        .policy-content ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        .policy-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tables (Responsive Layout support) */
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .policy-content table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        .policy-content th, 
+        .policy-content td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .policy-content th {
+            background-color: var(--bg-body);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .policy-content tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Blockquotes */
+        .policy-content blockquote {
+            border-left: 4px solid var(--accent);
+            padding: 0.75rem 1.25rem;
+            margin: 1.5rem 0;
+            background-color: var(--bg-body);
+            color: var(--text-secondary);
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        /* Footer styling */
+        footer {
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+            padding: 2rem 1.25rem;
+            margin-top: auto;
+            width: 100%;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Mobile Styling / WebView Optimized */
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+
+            .header {
+                margin-bottom: 1.5rem;
+            }
+
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .card {
+                padding: 1.5rem;
+                border-radius: 8px;
+                box-shadow: var(--shadow-sm);
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.25rem;
+            }
+
+            .footer-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+        }
+
+        /* Printing optimizations */
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+            }
+
+            .container {
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .card {
+                border: none;
+                box-shadow: none;
+                padding: 0;
+            }
+
+            .brand-icon, footer {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="brand-icon">
+                <!-- Shield Lock Icon for Privacy Policy -->
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="M12 8v4"></path>
+                    <path d="M12 16h.01"></path>
+                </svg>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p>Please read our privacy guidelines to understand how we protect your personal information.</p>
+        </header>
+
+        <!-- Card Wrapper -->
+        <main class="card">
+            <!-- Injected Content Placeholder -->
+            <article class="policy-content">
+                <p><strong>Last Updated: June 24, 2026</strong></p>
+                <p>This Privacy Policy applies to the <strong>Kventro</strong> mobile application and any related services operated by <strong>Kalpesh</strong> (referred to as the "Service Provider"). This Privacy Policy explains how information is collected, used, disclosed, and protected when you use the Application.</p>
+
+                <h2>Information We Collect</h2>
+                <p>The Application may collect the following types of information:</p>
+
+                <h3>Personal Information</h3>
+                <p>When using the Application, you may be asked to provide certain personally identifiable information, including but not limited to:</p>
+                <ul>
+                    <li>Name</li>
+                    <li>Email address</li>
+                    <li>Phone number</li>
+                    <li>Profile information</li>
+                    <li>Booking and event details</li>
+                    <li>Communication preferences</li>
+                    <li>Any information voluntarily provided by you</li>
+                </ul>
+
+                <h3>Automatically Collected Information</h3>
+                <p>The Application may automatically collect certain information, including:</p>
+                <ul>
+                    <li>Device Internet Protocol (IP) address</li>
+                    <li>Device type and operating system</li>
+                    <li>Application usage statistics</li>
+                    <li>Pages or screens visited within the Application</li>
+                    <li>Date, time, and duration of usage</li>
+                    <li>Crash reports and diagnostic information</li>
+                </ul>
+
+                <h2>Booking Information</h2>
+                <p>The Application may collect information related to event planning and bookings, including:</p>
+                <ul>
+                    <li>Event type</li>
+                    <li>Event date and time</li>
+                    <li>Guest count</li>
+                    <li>Venue or event location</li>
+                    <li>Selected services, packages, decorations, cakes, or add-ons</li>
+                    <li>Communications with service providers</li>
+                </ul>
+                <p>This information is used to facilitate bookings, provide services, and improve user experience.</p>
+
+                <h2>Payment Information</h2>
+                <p>The Application may use third-party payment processors such as Razorpay to process payments.</p>
+                <p>The Service Provider does not store complete debit card numbers, credit card numbers, UPI PINs, banking credentials, or other sensitive payment information. Payment transactions are processed directly by the payment provider in accordance with their own privacy policies and security standards.</p>
+
+                <h2>Location Information</h2>
+                <p>The Application may collect your device's location information when you grant permission.</p>
+                <p>Location data may be used to:</p>
+                <ul>
+                    <li>Display maps and location-based features</li>
+                    <li>Help users find nearby services and providers</li>
+                    <li>Enable event planning and venue selection</li>
+                    <li>Improve recommendations and Application functionality</li>
+                    <li>Support booking and service delivery operations</li>
+                </ul>
+                <p>You may disable location permissions through your device settings, although some features may not function properly.</p>
+
+                <h2>Google Maps and Location Services</h2>
+                <p>The Application may use Google Maps Platform services, including Google Maps SDK and related APIs, to provide map functionality, navigation, venue selection, and location-based services.</p>
+                <p>Google may collect and process information according to its own privacy policies. By using location-enabled features, you acknowledge and consent to such collection and processing as necessary to provide these services.</p>
+
+                <h2>Cookies and Tracking Technologies</h2>
+                <p>The Application and its third-party service providers may use cookies, SDKs, analytics tools, pixels, and similar technologies to:</p>
+                <ul>
+                    <li>Improve functionality</li>
+                    <li>Analyze usage patterns</li>
+                    <li>Enhance performance</li>
+                    <li>Maintain security</li>
+                    <li>Deliver Application services</li>
+                </ul>
+                <p>Where required by applicable law, consent will be obtained before using non-essential tracking technologies.</p>
+
+                <h2>Third-Party Services</h2>
+                <p>The Application may use third-party services including, but not limited to:</p>
+                <ul>
+                    <li>Firebase Authentication</li>
+                    <li>Firebase Firestore</li>
+                    <li>Firebase Cloud Storage</li>
+                    <li>Firebase Analytics</li>
+                    <li>Google Maps Platform</li>
+                    <li>Razorpay Payment Gateway</li>
+                </ul>
+                <p>These third-party providers may collect, process, and store information in accordance with their own privacy policies.</p>
+
+                <h2>How We Use Information</h2>
+                <p>The Service Provider may use collected information to:</p>
+                <ul>
+                    <li>Provide and maintain the Application</li>
+                    <li>Process bookings and payments</li>
+                    <li>Verify user identity</li>
+                    <li>Improve Application performance</li>
+                    <li>Respond to support requests</li>
+                    <li>Send service-related notifications</li>
+                    <li>Prevent fraud and unauthorized activities</li>
+                    <li>Comply with legal obligations</li>
+                    <li>Send marketing communications where permitted by law</li>
+                </ul>
+
+                <h2>Information Sharing and Disclosure</h2>
+                <p>The Service Provider may disclose information:</p>
+                <ul>
+                    <li>To trusted service providers acting on our behalf</li>
+                    <li>To process payments and bookings</li>
+                    <li>To comply with legal obligations</li>
+                    <li>To respond to lawful government requests</li>
+                    <li>To investigate fraud or security incidents</li>
+                    <li>To protect the rights, safety, and property of users or the Service Provider</li>
+                </ul>
+                <p>The Service Provider does not sell users' personal information.</p>
+
+                <h2>International Data Transfers</h2>
+                <p>The Service Provider or its third-party service providers may transfer and process personal data outside your country of residence.</p>
+                <p>Where required by applicable law, appropriate safeguards will be implemented, including:</p>
+                <ul>
+                    <li>Standard Contractual Clauses (SCCs)</li>
+                    <li>Adequacy decisions</li>
+                    <li>Other legally recognized transfer mechanisms</li>
+                    <li>User consent where required</li>
+                </ul>
+
+                <h2>Your Rights</h2>
+                <p>Depending on applicable law, you may have the right to:</p>
+                <ul>
+                    <li>Access your personal information</li>
+                    <li>Correct inaccurate information</li>
+                    <li>Request deletion of personal information</li>
+                    <li>Withdraw consent</li>
+                    <li>Restrict or object to certain processing activities</li>
+                    <li>Request a copy of your personal data</li>
+                </ul>
+                <p>To exercise these rights, contact:</p>
+                <p><strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+
+                <h2>California Privacy Rights (CCPA/CPRA)</h2>
+                <p>If you are a California resident, you may have the right to:</p>
+                <ul>
+                    <li>Know what personal information is collected</li>
+                    <li>Request deletion of personal information</li>
+                    <li>Opt out of the sale or sharing of personal information</li>
+                    <li>Receive equal service regardless of exercising privacy rights</li>
+                </ul>
+                <p>Requests may be submitted to:</p>
+                <p><strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+
+                <h2>Permissions Used</h2>
+                <p>The Application may request permissions including:</p>
+                <ul>
+                    <li>Precise Location</li>
+                    <li>Approximate Location</li>
+                    <li>Camera</li>
+                    <li>Photos and Media Access</li>
+                    <li>Internet Access</li>
+                    <li>Notifications</li>
+                </ul>
+                <p>Permissions are requested only when necessary for Application functionality.</p>
+
+                <h2>Opt-Out Rights</h2>
+                <p>You may stop all collection of information by uninstalling the Application.</p>
+                <p>Please note that uninstalling the Application does not automatically delete information already collected or transmitted.</p>
+                <p>To request deletion of personal information, contact:</p>
+                <p><strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+
+                <h2>Account Deletion</h2>
+                <p>Users may request deletion of their account and associated personal data by contacting:</p>
+                <p><strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+                <p>Certain information may be retained where required by law, security obligations, dispute resolution, fraud prevention, or legitimate business purposes.</p>
+
+                <h2>Data Retention</h2>
+                <p>The Service Provider retains information as follows:</p>
+                <ul>
+                    <li>User Account Data: For the duration of account usage and up to 12 months thereafter</li>
+                    <li>Booking and Transaction Data: As required for legal, accounting, and business purposes</li>
+                    <li>Automatically Collected Data: Up to 24 months</li>
+                    <li>Aggregated and Anonymized Data: Indefinitely</li>
+                </ul>
+                <p>Retention periods may be extended where required by law.</p>
+
+                <h2>Children's Privacy</h2>
+                <p>The Application is not intended for individuals under the age of 18 years.</p>
+                <p>The Service Provider does not knowingly collect personal information from children under 18. If you believe a child has provided personal information, please contact the Service Provider immediately so appropriate action can be taken.</p>
+
+                <h2>Security</h2>
+                <p>The Service Provider implements reasonable administrative, technical, and organizational safeguards to protect personal information against unauthorized access, disclosure, alteration, or destruction.</p>
+                <p>However, no method of transmission over the Internet or electronic storage is completely secure.</p>
+
+                <h2>Data Breach Notification</h2>
+                <p>If a data breach affecting personal information occurs, the Service Provider will provide notification as required by applicable law.</p>
+
+                <h2>Changes to This Privacy Policy</h2>
+                <p>The Service Provider may update this Privacy Policy from time to time.</p>
+                <p>Material changes will be communicated through the Application, website, or other appropriate means. Continued use of the Application after changes become effective constitutes acceptance of the updated Privacy Policy.</p>
+                <p>Previous versions may be requested by contacting the Service Provider.</p>
+
+                <h2>Governing Law</h2>
+                <p>This Privacy Policy shall be governed by and interpreted in accordance with the laws of India.</p>
+
+                <h2>Your Consent</h2>
+                <p>By using the Application, you consent to the collection, use, and disclosure of information as described in this Privacy Policy.</p>
+                <p>Where processing is based on consent, you may withdraw consent at any time, subject to legal and operational requirements.</p>
+
+                <h2>Contact Us</h2>
+                <p>If you have any questions regarding this Privacy Policy or the Application's privacy practices, please contact:</p>
+                <p><strong>Service Provider:</strong> Kalpesh<br>
+                <strong>Email:</strong> <a href="mailto:kventro2@gmail.com">kventro2@gmail.com</a></p>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                &copy; <span id="current-year">2026</span> All rights reserved.
+            </div>
+            <div class="footer-links">
+                <a href="terms-and-conditions.html">Terms & Conditions</a>
+                <a href="refund-cancellation-policy.html">Refund & Cancellation</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update year dynamically
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
